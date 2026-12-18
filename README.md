@@ -4,6 +4,12 @@ An Android app, built in **Kotlin**, that connects patients with doctors and car
 
 > Team project
 
+## 📱 Screenshots
+
+| Home | Find a doctor | AI health assistant | Sign up |
+|---|---|---|---|
+| <img src="docs/screenshots/home.png" width="200" alt="Home screen with categories and top doctors"> | <img src="docs/screenshots/discover.png" width="200" alt="List of doctors with message and book buttons"> | <img src="docs/screenshots/ai-chat.png" width="200" alt="Chat with the AI health assistant"> | <img src="docs/screenshots/signup.png" width="200" alt="Sign up form for patients and doctors"> |
+
 ---
 
 ## ✨ Features
